@@ -76,6 +76,7 @@ Runs at `http://localhost:3000`.
 - `docker-compose.prod.yml` is the production stack file
 - See `docs/DEPLOYMENT.md` for the live deployment checklist and startup steps
 - For the requested hosted split, see `docs/VERCEL_RAILWAY_DEPLOY.md`
+- For the current Render-based backend path, see `docs/RENDER_DEPLOY.md`
 
 ## Guardrails
 
