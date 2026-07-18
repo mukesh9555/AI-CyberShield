@@ -23,7 +23,9 @@ class Settings(BaseSettings):
     DATABASE_URL: str
 
     # --- Redis ---
-    REDIS_URL: str
+    # Optional for the current web app runtime. Keep configurable so Redis can
+    # be added later for Celery/background jobs without changing code.
+    REDIS_URL: str | None = None
 
     # --- JWT ---
     JWT_SECRET_KEY: str
